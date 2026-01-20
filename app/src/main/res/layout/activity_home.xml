@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@android:color/white">
+
+    <!-- LOGO -->
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:src="@mipmap/ic_launcher"
+        android:contentDescription="Logo Amigo Fiel"/>
+
+    <!-- TÍTULO -->
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/imgLogo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:text="Amigo Fiel"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#000000"/>
+
+    <!-- SUBTÍTULO -->
+    <TextView
+        android:id="@+id/txtSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtTitle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:text="Programa de lealtad"
+        android:textSize="16sp"
+        android:textColor="#666666"/>
+
+    <!-- BOTÓN TARJETA -->
+    <Button
+        android:id="@+id/btnCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtSubtitle"
+        android:layout_marginTop="40dp"
+        android:text="Mi tarjeta digital"/>
+
+    <!-- BOTÓN ESCÁNER -->
+    <Button
+        android:id="@+id/btnScanner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btnCard"
+        android:layout_marginTop="16dp"
+        android:text="Escanear QR"/>
+
+</RelativeLayout>

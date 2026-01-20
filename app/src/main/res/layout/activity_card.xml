@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- TÍTULO -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tarjeta Amigo Fiel"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- NOMBRE -->
+        <TextView
+            android:id="@+id/txtNombre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <!-- CORREO -->
+        <TextView
+            android:id="@+id/txtCorreo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="correo@email.com"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- FOLIO -->
+        <TextView
+            android:id="@+id/txtFolio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Folio: 170000001"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- QR -->
+        <ImageView
+            android:id="@+id/imgQR"
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:contentDescription="QR"/>
+
+        <!-- CÓDIGO DE BARRAS -->
+        <ImageView
+            android:id="@+id/imgBarcode"
+            android:layout_width="300dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="16dp"
+            android:contentDescription="Barcode"/>
+
+    </LinearLayout>
+</ScrollView>
