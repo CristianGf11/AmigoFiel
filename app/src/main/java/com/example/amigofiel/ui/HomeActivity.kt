@@ -2,26 +2,24 @@ package com.example.amigofiel.ui
 
 import android.content.Intent
 import android.os.Bundle
+import android.widget.Button
 import androidx.appcompat.app.AppCompatActivity
-import com.example.amigofiel.databinding.ActivityHomeBinding
+import com.example.amigofiel.R
 
 class HomeActivity : AppCompatActivity() {
 
-    private lateinit var binding: ActivityHomeBinding
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_home)
 
-        binding = ActivityHomeBinding.inflate(layoutInflater)
-        setContentView(binding.root)
+        val btnMiTarjeta = findViewById<Button>(R.id.btnMiTarjeta)
+        val btnEscanear = findViewById<Button>(R.id.btnEscanear)
 
-        // Abrir tarjeta digital
-        binding.btnCard.setOnClickListener {
+        btnMiTarjeta.setOnClickListener {
             startActivity(Intent(this, CardActivity::class.java))
         }
 
-        // Abrir escáner QR
-        binding.btnScanner.setOnClickListener {
+        btnEscanear.setOnClickListener {
             startActivity(Intent(this, ScannerActivity::class.java))
         }
     }

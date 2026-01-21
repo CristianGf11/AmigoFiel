@@ -14,19 +14,27 @@ class LoginActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_login)
 
-        val etUsuario = findViewById<EditText>(R.id.etUsuario)
-        val etPassword = findViewById<EditText>(R.id.etPassword)
+        // Referencias correctas (MISMO NOMBRE QUE EN XML)
+        val edtUsuario = findViewById<EditText>(R.id.edtUsuario)
+        val edtPassword = findViewById<EditText>(R.id.edtPassword)
         val btnLogin = findViewById<Button>(R.id.btnLogin)
-        val tvRegister = findViewById<TextView>(R.id.tvRegister)
+        val txtRegister = findViewById<TextView>(R.id.txtRegister)
 
+        // Botón iniciar sesión
         btnLogin.setOnClickListener {
-            // Por ahora solo navega (luego validamos)
-            startActivity(Intent(this, HomeActivity::class.java))
+            val usuario = edtUsuario.text.toString()
+            val password = edtPassword.text.toString()
+
+            // Por ahora solo pasamos directo al Home
+            val intent = Intent(this, HomeActivity::class.java)
+            startActivity(intent)
             finish()
         }
 
-        tvRegister.setOnClickListener {
-            startActivity(Intent(this, RegisterActivity::class.java))
+        // Ir a registro
+        txtRegister.setOnClickListener {
+            val intent = Intent(this, RegisterActivity::class.java)
+            startActivity(intent)
         }
     }
 }
